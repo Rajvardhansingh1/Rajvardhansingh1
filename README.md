@@ -91,6 +91,13 @@ Finds everything that quietly stopped being true after an API change, with the e
 ## Recently Pushed Repos
 
 <!-- RECENT-REPOS:START -->
+| Repo | Description | Language | Last push |
+|---|---|---|---|
+| [VoiceAgenticTool](https://github.com/Rajvardhansingh1/VoiceAgenticTool) |  |  | 2026-11-29 |
+| [RecoveryOS](https://github.com/Rajvardhansingh1/RecoveryOS) |  | Python | 2026-10-25 |
+| [SpecTrace](https://github.com/Rajvardhansingh1/SpecTrace) |  | Python | 2026-10-19 |
+| [DriftWatch](https://github.com/Rajvardhansingh1/DriftWatch) |  | Python | 2026-10-14 |
+| [SentinelaiFraudCopilotProject](https://github.com/Rajvardhansingh1/SentinelaiFraudCopilotProject) |  | Python | 2026-09-26 |
 <!-- RECENT-REPOS:END -->
 
 *This list updates itself daily via GitHub Actions.*
